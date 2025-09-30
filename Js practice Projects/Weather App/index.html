@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+
+                 <!-- main container -->
+    <div class="container">
+                   <!-- search container -->
+        <div class="search_container">
+            <i class="fa-solid fa-magnifying-glass search_icon"></i>
+            <input type="text" 
+            class="search_field"  placeholder="search your city ">
+        </div>
+                   <!-- weather container -->
+        <div class="weather_container">
+            <div class="weather_info">
+                <p class="weather_city">London, United Kingdom</p>
+                <p class="weather_date">Friday,Feburary 23,2024 at 10:37 AM</p>
+                <p class="weather_forecast">clouds </p>
+                <p class="weather_icon"></p>
+                <p class="temperature">278</p>
+                <div class="minmax_temp">
+                    <p class="min_temp">Min: 277</p>
+                    <p class="max_temp">Max: 288</p>
+                </div>
+            </div>
+                      <!-- weather extra details -->
+            <div class="weather_extra_details">
+                        <!-- feels like card -->
+                <div class="Feels_like_card">
+                    <i class="fa-solid fa-temperature-three-quarters"></i>
+                    <div class="feels_like_details">
+                        <p class="Title">Feels Like</p>
+                        <p class="Temp">277</p>
+                    </div>
+                </div>
+                          <!-- humidity card -->
+                <div class="Humidity_card">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div class="Humidity_details">
+                        <p class="Title">Humidity</p>
+                        <p class="Humidity">277</p>
+                    </div>
+                </div>
+                         <!-- wind card -->
+                <div class="Wind_card">
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="Wind_card_details">
+                        <p class="Title">Wind</p>
+                        <p class="Wind_speed">277</p>
+                    </div>
+                </div>
+                        <!-- pressure card -->
+                <div class="Pressure_card">
+                    <i class="fa-solid fa-gauge-high"></i>
+                    <div class="Pressure_details">
+                        <p class="Title">Pressure</p>
+                        <p class="Pressure">277</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

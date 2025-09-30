@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: #82c3da;
+}
+
+.quote_container{
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 6px;
+    background: white;
+    width: 400px;
+   min-height:200px;
+    /* border: 1px solid brown; */
+    border-radius: 5px;
+    margin-inline: auto;
+    margin-top: 70px;
+}
+
+.title{
+    margin-bottom: 0px;
+}
+
+.get-quoteBtn{
+    padding: 9px;
+    border: none;
+    border-radius: 6px;
+    background: #2972db;
+}
+
+.quote{
+    text-align: center;
+    margin-bottom: 7px;
+}

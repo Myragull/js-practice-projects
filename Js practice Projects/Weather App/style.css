@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background: #000;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    margin-top: 30px;
+    margin-inline: auto;
+    display: flex;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    flex-direction: column;
+    gap: 2rem;
+    /* align-items: center; */
+    width: 600px;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.search_container{
+    padding: 5px  7px;
+    background: black;
+    border-radius: 5px;
+    width: 37%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search_icon{
+    color: rgb(245, 243, 243);
+}
+
+.search_field{
+    color: white;
+    background: black;
+    outline: none;
+    border: none;
+}
+
+.weather_container{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 1px solid rgb(0, 0, 0);
+    align-items: center;
+}
+
+.weather_city{
+    font-weight: 900;
+    font-size: 1.7rem;
+}
+
+.weather_date{
+    font-size: 12px;
+}
